@@ -448,30 +448,34 @@
 <table>
 <tbody align="center">
   <tr>
-    <td colspan="3">input: 227x227x3 (RGB image)</td>
+    <td colspan="3">input: 3x227x227(RGB image)</td>
   </tr>
   <tr>
     <td>Convolutional Layer</td>
-    <td>kernel: 96x 11x11x3</td>
+    <td>kernel: 3x96x11x11</td>
     <td>stride=4; padding=0</td>
-  </tr>
-  <tr>
-    <td>Max Pooling</td>
-    <td>kernel: 3x3</td>
-    <td>stride=2</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
     <td colspan="2">features: 96</td>
   </tr>
   <tr>
+    <td>Max Pooling</td>
+    <td>kernel: 3x3</td>
+    <td>stride=2</td>
+  </tr>
+  <tr>
     <td>ReLU (non-linearity)</td>
     <td colspan="2"></td>
   </tr>
   <tr>
     <td>Convolutional Layer</td>
-    <td>kernel: 256x 5x5x96</td>
+    <td>kernel: 96x256x5x5</td>
     <td>stride=1; padding=2</td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 256</td>
   </tr>
   <tr>
     <td>Max Pooling</td>
@@ -479,47 +483,42 @@
     <td>stride=2</td>
   </tr>
   <tr>
-    <td>Batch Normalization</td>
-    <td colspan="2">features: 256</td>
-  </tr>
-  <tr>
     <td>ReLU (non-linearity)</td>
     <td colspan="2"></td>
-  </tr>
-  <tr>
-    <td>Batch Normalization</td>
-    <td colspan="2">features: 256</td>
   </tr>
   <tr>
     <td>Convolutional Layer</td>
-    <td>kernel: 384x 3x3x256</td>
-    <td>stride=1; padding=1</td>
-  </tr>
-  <tr>
-    <td>ReLU (non-linearity)</td>
-    <td colspan="2"></td>
+    <td colspan="2">kernel: 256x384x3x3</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
     <td colspan="2">features: 384</td>
   </tr>
   <tr>
-    <td>Convolutional Layer</td>
-    <td>kernel: 384x 3x3x384</td>
-    <td>stride=1; padding=1</td>
-  </tr>
-  <tr>
     <td>ReLU (non-linearity)</td>
     <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Convolutional Layer</td>
+    <td>kernel: 384x384x3x3</td>
+    <td>stride=1; padding=1</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
     <td colspan="2">features: 384</td>
   </tr>
   <tr>
+    <td>ReLU (non-linearity)</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
     <td>Convolutional Layer</td>
-    <td>kernel: 256x 3x3x384</td>
+    <td>kernel: 384x256x3x3</td>
     <td>stride=1; padding=1</td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 256</td>
   </tr>
   <tr>
     <td>Max Pooling</td>
@@ -535,7 +534,7 @@
   </tr>
   <tr>
     <td>Fully Connected Layer</td>
-    <td colspan="2">kernel: 4096x1</td>
+    <td colspan="2">kernel: 9216x4096</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
@@ -546,8 +545,12 @@
     <td colspan="2"></td>
   </tr>
   <tr>
+    <td>Dropout</td>
+    <td colspan="2">probability: 0.5</td>
+  </tr>
+  <tr>
     <td>Fully Connected Layer</td>
-    <td colspan="2">kernel: 4096x1</td>
+    <td colspan="2">kernel: 4096x4096</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
@@ -558,8 +561,12 @@
     <td colspan="2"></td>
   </tr>
   <tr>
+    <td>Dropout</td>
+    <td colspan="2">probability: 0.5</td>
+  </tr>
+  <tr>
     <td>Fully Connected Layer</td>
-    <td colspan="2">kernel: 1000x1</td>
+    <td colspan="2">kernel: 4096x1000</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
@@ -568,48 +575,36 @@
 </tbody>
 </table>
 
-## ResNet
+## ResNet-18
 
 <table>
 <tbody align="center">
   <tr>
-    <td colspan="4">input: 227x227x3 (RGB image)</td>
+    <td colspan="5">input: 3x227x227 (RGB image)</td>
   </tr>
   <tr>
-    <td colspan="2">Convolutional Layer</td>
-    <td>kernel: 64x 7x7x3</td>
+    <td colspan="3">Convolutional Layer</td>
+    <td>kernel: 3x64x7x7</td>
     <td>stride=2; padding=3</td>
   </tr>
   <tr>
-    <td colspan="2">Batch Normalization</td>
+    <td colspan="3">Batch Normalization</td>
     <td colspan="2">features: 64</td>
   </tr>
   <tr>
-    <td colspan="2">ReLU</td>
+    <td colspan="3">ReLU</td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td colspan="2">Max Pooling</td>
+    <td colspan="3">Max Pooling</td>
     <td>kernel: 3x3</td>
     <td>stride=2; padding=1</td>
   </tr>
   <tr>
-    <td rowspan="10">3x</td>
+    <td rowspan="12">First<br>Group</td>
+    <td rowspan="6">Basic Block</td>
     <td>Convolutional Layer</td>
-    <td>kernel: 64x 1x1x64</td>
-    <td>stride=1; padding=0</td>
-  </tr>
-  <tr>
-    <td>Batch Normalization</td>
-    <td colspan="2">features: 64</td>
-  </tr>
-  <tr>
-    <td>ReLU</td>
-    <td colspan="2"></td>
-  </tr>
-  <tr>
-    <td>Convolutional Layer</td>
-    <td>kernel: 64x 3x3x64</td>
+    <td>kernel: 64x64x3x3</td>
     <td>stride=1; padding=1</td>
   </tr>
   <tr>
@@ -622,31 +617,26 @@
   </tr>
   <tr>
     <td>Convolutional Layer</td>
-    <td>kernel: 256x 1x1x64</td>
-    <td>stride=1; padding=0</td>
+    <td>kernel: 64x64x3x3</td>
+    <td>stride=1; padding=1</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
-    <td colspan="2">features: 256</td>
+    <td colspan="2">features: 64</td>
   </tr>
   <tr>
     <td>ReLU</td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td>(Downsample)</td>
-    <td>kernel: 256x 1x1x64</td>
-    <td>stride=1; padding=0</td>
-  </tr>
-  <tr>
-    <td rowspan="10">4x</td>
+    <td rowspan="6">Basic Block</td>
     <td>Convolutional Layer</td>
-    <td>kernel: 128x 1x1x256</td>
-    <td>stride=1; padding=0</td>
+    <td>kernel: 64x64x3x3</td>
+    <td>stride=1; padding=1</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
-    <td colspan="2">features: 128</td>
+    <td colspan="2">features: 64</td>
   </tr>
   <tr>
     <td>ReLU</td>
@@ -654,7 +644,22 @@
   </tr>
   <tr>
     <td>Convolutional Layer</td>
-    <td>kernel: 128x 3x3x128</td>
+    <td>kernel: 64x64x3x3</td>
+    <td>stride=1; padding=1</td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 64</td>
+  </tr>
+  <tr>
+    <td>ReLU</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td rowspan="13">Second<br>Group</td>
+    <td rowspan="7">Basic Block</td>
+    <td>Convolutional Layer</td>
+    <td>kernel: 64x128x3x3</td>
     <td>stride=2; padding=1</td>
   </tr>
   <tr>
@@ -667,31 +672,32 @@
   </tr>
   <tr>
     <td>Convolutional Layer</td>
-    <td>kernel: 512x 1x1x128</td>
-    <td>stride=1; padding=0</td>
+    <td>kernel: 128x128x3x3</td>
+    <td>stride=1; padding=1</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
-    <td colspan="2">features: 512</td>
-  </tr>
-  <tr>
-    <td>ReLU</td>
-    <td colspan="2"></td>
+    <td colspan="2">features: 128</td>
   </tr>
   <tr>
     <td>(Downsample)</td>
-    <td>kernel: 512x 1x1x256</td>
-    <td>stride=1; padding=0</td>
+    <td>kernel: 64x128x1x1</td>
+    <td>stride=2; padding=0</td>
   </tr>
   <tr>
-    <td rowspan="10">6x</td>
+    <td>ReLU</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td rowspan="6">Basic Block</td>
     <td>Convolutional Layer</td>
-    <td>kernel: 256x 1x1x512</td>
-    <td>stride=1; padding=0</td>
+    <td>kernel: 128x128x3x3</td>
+    <td>stride=1; padding=1</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
-    <td colspan="2">features: 256</td>
+    <td colspan="2">features: 128</td>
   </tr>
   <tr>
     <td>ReLU</td>
@@ -699,7 +705,22 @@
   </tr>
   <tr>
     <td>Convolutional Layer</td>
-    <td>kernel: 256x 3x3x256</td>
+    <td>kernel: 128x128x3x3</td>
+    <td>stride=1; padding=1</td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 128</td>
+  </tr>
+  <tr>
+    <td>ReLU</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td rowspan="13">Third<br>Group</td>
+    <td rowspan="7">Basic Block</td>
+    <td>Convolutional Layer</td>
+    <td>kernel: 128x256x3x3</td>
     <td>stride=2; padding=1</td>
   </tr>
   <tr>
@@ -712,31 +733,32 @@
   </tr>
   <tr>
     <td>Convolutional Layer</td>
-    <td>kernel: 1024x 1x1x256</td>
-    <td>stride=1; padding=0</td>
+    <td>kernel: 256x256x3x3</td>
+    <td>stride=1; padding=1</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
-    <td colspan="2">features: 1024</td>
-  </tr>
-  <tr>
-    <td>ReLU</td>
-    <td colspan="2"></td>
+    <td colspan="2">features: 256</td>
   </tr>
   <tr>
     <td>(Downsample)</td>
-    <td>kernel: 1024x 1x1x512</td>
-    <td>stride=1; padding=0</td>
+    <td>kernel: 128x256x1x1</td>
+    <td>stride=2; padding=0</td>
   </tr>
   <tr>
-    <td rowspan="10">3x</td>
+    <td>ReLU</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td rowspan="6">Basic Block</td>
     <td>Convolutional Layer</td>
-    <td>kernel: 512x 1x1x1024</td>
-    <td>stride=1; padding=0</td>
+    <td>kernel: 256x256x3x3</td>
+    <td>stride=1; padding=1</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
-    <td colspan="2">features: 512</td>
+    <td colspan="2">features: 256</td>
   </tr>
   <tr>
     <td>ReLU</td>
@@ -744,7 +766,22 @@
   </tr>
   <tr>
     <td>Convolutional Layer</td>
-    <td>kernel: 512x 3x3x512</td>
+    <td>kernel: 256x256x3x3</td>
+    <td>stride=1; padding=1</td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 256</td>
+  </tr>
+  <tr>
+    <td>ReLU</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td rowspan="13">Fourth<br>Group</td>
+    <td rowspan="7">Basic Block</td>
+    <td>Convolutional Layer</td>
+    <td>kernel: 256x512x3x3</td>
     <td>stride=2; padding=1</td>
   </tr>
   <tr>
@@ -757,33 +794,62 @@
   </tr>
   <tr>
     <td>Convolutional Layer</td>
-    <td>kernel: 2048x 1x1x512</td>
-    <td>stride=1; padding=0</td>
+    <td>kernel: 512x512x3x3</td>
+    <td>stride=1; padding=1</td>
   </tr>
   <tr>
     <td>Batch Normalization</td>
-    <td colspan="2">features: 2048</td>
+    <td colspan="2">features: 512</td>
+  </tr>
+  <tr>
+    <td>(Downsample)</td>
+    <td>kernel: 256x512x1x1</td>
+    <td>stride=2; padding=0</td>
+  </tr>
+  <tr>
+    <td>ReLU</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td rowspan="6">Basic Block</td>
+    <td>Convolutional Layer</td>
+    <td>kernel: 512x512x3x3</td>
+    <td>stride=1; padding=1</td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 512</td>
   </tr>
   <tr>
     <td>ReLU</td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td>(Downsample)</td>
-    <td>kernel: 2048x 1x1x1024</td>
-    <td>stride=1; padding=0</td>
+    <td>Convolutional Layer</td>
+    <td>kernel: 512x512x3x3</td>
+    <td>stride=1; padding=1</td>
   </tr>
   <tr>
-    <td colspan="2">Average Pooling</td>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 512</td>
+  </tr>
+  <tr>
+    <td>ReLU</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="3">Average Pooling</td>
     <td>kernel: 7x7</td>
     <td>stride=7</td>
   </tr>
   <tr>
-    <td colspan="4">reshape: 2048x1x1 =&gt; 2048x1</td>
+    <td colspan="5">reshape: 512x1x1 =&gt; 512x1</td>
   </tr>
   <tr>
-    <td colspan="2">Fully Connected Layer</td>
-    <td colspan="2">kernel: 1000x1 </td>
+    <td colspan="3">Fully Connected Layer</td>
+    <td colspan="2">kernel: 512x1000</td>
   </tr>
 </tbody>
 </table>

@@ -443,7 +443,130 @@
 
 # ImageNet
 
-## To do: AlexNet (ImageNet)
+## AlexNet
+
+<table>
+<tbody align="center">
+  <tr>
+    <td colspan="3">input: 227x227x3 (RGB image)</td>
+  </tr>
+  <tr>
+    <td>Convolutional Layer</td>
+    <td>kernel: 96x 11x11x3</td>
+    <td>stride=4; padding=0</td>
+  </tr>
+  <tr>
+    <td>Max Pooling</td>
+    <td>kernel: 3x3</td>
+    <td>stride=2</td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 96</td>
+  </tr>
+  <tr>
+    <td>ReLU (non-linearity)</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Convolutional Layer</td>
+    <td>kernel: 256x 5x5x96</td>
+    <td>stride=1; padding=2</td>
+  </tr>
+  <tr>
+    <td>Max Pooling</td>
+    <td>kernel: 3x3</td>
+    <td>stride=2</td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 256</td>
+  </tr>
+  <tr>
+    <td>ReLU (non-linearity)</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 256</td>
+  </tr>
+  <tr>
+    <td>Convolutional Layer</td>
+    <td>kernel: 384x 3x3x256</td>
+    <td>stride=1; padding=1</td>
+  </tr>
+  <tr>
+    <td>ReLU (non-linearity)</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 384</td>
+  </tr>
+  <tr>
+    <td>Convolutional Layer</td>
+    <td>kernel: 384x 3x3x384</td>
+    <td>stride=1; padding=1</td>
+  </tr>
+  <tr>
+    <td>ReLU (non-linearity)</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 384</td>
+  </tr>
+  <tr>
+    <td>Convolutional Layer</td>
+    <td>kernel: 256x 3x3x384</td>
+    <td>stride=1; padding=1</td>
+  </tr>
+  <tr>
+    <td>Max Pooling</td>
+    <td>kernel: 3x3</td>
+    <td>stride=2</td>
+  </tr>
+  <tr>
+    <td>ReLU (non-linearity)</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td colspan="3">reshape: 256x6x6 =&gt; 9216x1</td>
+  </tr>
+  <tr>
+    <td>Fully Connected Layer</td>
+    <td colspan="2">kernel: 4096x1</td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 4096</td>
+  </tr>
+  <tr>
+    <td>ReLU (non-linearity)</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Fully Connected Layer</td>
+    <td colspan="2">kernel: 4096x1</td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 4096</td>
+  </tr>
+  <tr>
+    <td>ReLU (non-linearity)</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Fully Connected Layer</td>
+    <td colspan="2">kernel: 1000x1</td>
+  </tr>
+  <tr>
+    <td>Batch Normalization</td>
+    <td colspan="2">features: 1000</td>
+  </tr>
+</tbody>
+</table>
 
 ## ResNet
 

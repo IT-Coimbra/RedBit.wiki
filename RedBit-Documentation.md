@@ -1,6 +1,6 @@
 Welcome to the RedBit documentation. Here you can find additional information about the RedBit framework implementation and results obtained with it, so far.
 
-# Implemented CNNs
+# CNN Architectures
 
 We have implemented multiple CNNs. We present the architectures of said CNNs,but only the baseline model. Each quantization method may introduce modifications to each CNN architecture. For more details, see the code implementation of each model in a specific quantization method.
 

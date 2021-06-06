@@ -1,3 +1,7 @@
+# Outline
+
+1. [LeNet-5](https://github.com/Andrefmds/RedBit/wiki/CNN-Architectures-Trained-With-MNIST#lenet-5)
+
 # LeNet-5
 
 <table>

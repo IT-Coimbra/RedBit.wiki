@@ -1,3 +1,7 @@
+# Outline:
+1. [ResNet](https://github.com/Andrefmds/RedBit/wiki/CNN-Architectures-Trained-With-CIFAR-10#resnet)
+2. [VGG-16](https://github.com/Andrefmds/RedBit/wiki/CNN-Architectures-Trained-With-CIFAR-10#vgg-16)
+
 # ResNet
 
 ResNet-20 and ResNet-50 are represented in the following table with N=3 for ResNet-20 and N=8 for ResNet-50.

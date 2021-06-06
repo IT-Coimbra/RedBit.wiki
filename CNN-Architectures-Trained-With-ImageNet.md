@@ -1,6 +1,8 @@
-# To do: Outline
-...
-...
+# Outline
+
+1. [AlexNet](https://github.com/Andrefmds/RedBit/wiki/CNN-Architectures-Trained-With-ImageNet#alexnet)
+2. [ResNet-18](https://github.com/Andrefmds/RedBit/wiki/CNN-Architectures-Trained-With-ImageNet#resnet-18)
+3. [VGG-16](https://github.com/Andrefmds/RedBit/wiki/CNN-Architectures-Trained-With-ImageNet#vgg-16)
 
 # AlexNet
 
@@ -134,7 +136,7 @@
 </tbody>
 </table>
 
-## ResNet-18
+# ResNet-18
 
 <table>
 <tbody align="center">

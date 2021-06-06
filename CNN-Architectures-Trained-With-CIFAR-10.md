@@ -193,7 +193,7 @@ Note: Different ResNet depths are available but not explored, for example ResNet
 # VGG-16
 
 <table>
-<tbody>
+<tbody align="center">
   <tr>
     <td colspan="3">input: 3x32x32 (RGB image)</td>
   </tr>

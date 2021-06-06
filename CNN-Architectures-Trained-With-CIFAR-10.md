@@ -188,7 +188,7 @@ ResNet-20 and ResNet-50 are represented in the following table with N=3 for ResN
 </tbody>
 </table>
 
-Note: Different ResNet depths are available but not explored, for example ResNet-56. The only criteria is to obey the following constraint, N=int((x-2)/6), where x is the number of layers the user intends to use, i.e. N must be an integer. The final number of effective layers will be l=N*6+2.
+Note: Different ResNet depths are available but not explored, for example, ResNet-56. The only criteria is to obey the constraint N=int((x-2)/6), where x is the number of layers the user intends to use, i.e., N must be an integer. The final number of effective layers will be l=N*6+2.
 
 # VGG-16
 

@@ -422,4 +422,4 @@ Note: Different ResNet depths are available but not explored, for example, ResNe
 </tbody>
 </table>
 
-Note: VGG-11, VGG-13 and VGG-19 is also implemented in code but not yet explored.
+Note: VGG-11, VGG-13, and VGG-19 are also implemented in code but not yet explored.

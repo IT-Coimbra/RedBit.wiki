@@ -1,7 +1,17 @@
 Results and hyperparameters used to achieve said results
 
 # Outline
-...
+
+1. [MNIST](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#mnist)
+    * [LeNet-5](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#lenet-5)
+2. [CIFAR-10](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#cifar-10)
+    * [ResNet-20](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#resnet-20)
+    * [ResNet-50](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#resnet-50)
+    * [VGG-16](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#vgg-16)
+3. [ImageNet](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#imagenet)
+    * [AlexNet](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#alexnet)
+    * [ResNet-18](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#resnet-18)
+    * [VGG-16](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#vgg-16-to-do-finish)
 
 ## MNIST
 

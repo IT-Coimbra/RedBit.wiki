@@ -12,7 +12,7 @@ Finally, to be trained with ImageNet, we implemented [AlexNet](https://github.co
 
 # Quantization Results
 
-We gathered a significant amount of test results across 3 datasets, [MNIST](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#mnist), [CIFAR-10](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#cifar-10), and [ImageNet](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#imagenet). Each test was conducted after finding out which combination of optimizer and initial learning rate was the optimal choice to achieve the best result. This search was conducted through smaller tests of 30 epochs for MNIST, 20 for CIFAR-10, and 10 epochs for ImageNet related CNNs.
+We gathered a significant amount of test results across 3 datasets, [MNIST](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#mnist), [CIFAR-10](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#cifar-10), and [ImageNet](https://github.com/Andrefmds/RedBit/wiki/Quantization-Results#imagenet). Each test was conducted after finding out which combination of optimizer and initial learning rate was the optimal choice to achieve the best result. This search was conducted through smaller tests of 30 epochs for MNIST, 20 epochs for CIFAR-10, and 10 epochs for ImageNet related CNNs.
 
 All tables show the final results we gathered, with the respective hyperparameters used to train the respective CNN.
 

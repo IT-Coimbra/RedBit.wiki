@@ -1,6 +1,6 @@
 # Outline:
-1. [ResNet](https://github.com/Andrefmds/RedBit/wiki/CNN-Architectures-Trained-With-CIFAR-10#resnet)
-2. [VGG-16](https://github.com/Andrefmds/RedBit/wiki/CNN-Architectures-Trained-With-CIFAR-10#vgg-16)
+1. [ResNet](https://github.com/IT-Coimbra/RedBit/wiki/CNN-Architectures-Trained-With-CIFAR-10#resnet)
+2. [VGG-16](https://github.com/IT-Coimbra/RedBit/wiki/CNN-Architectures-Trained-With-CIFAR-10#vgg-16)
 
 # ResNet
 

@@ -21,6 +21,3 @@ For MNIST, we collected quantization results with [LeNet-5](https://github.com/I
 For CIFAR-10, we collected quantization results for [ResNet-20](https://github.com/IT-Coimbra/RedBit/wiki/Quantization-Results#resnet-20), [ResNet-50](https://github.com/IT-Coimbra/RedBit/wiki/Quantization-Results#resnet-50), and [VGG-16](https://github.com/IT-Coimbra/RedBit/wiki/Quantization-Results#vgg-16).
 
 Finally, for ImageNet we collected quantization results for [AlexNet](https://github.com/IT-Coimbra/RedBit/wiki/Quantization-Results#alexnet), [ResNet-18](https://github.com/IT-Coimbra/RedBit/wiki/Quantization-Results#resnet-18), and VGG-16.
-
-
-# Design Space Exploration
